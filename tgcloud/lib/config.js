@@ -5,7 +5,7 @@ export const config = {
   ADMINS: [6838036467],
 
   // Address of the settings page, for /settings. `npx tgcloud push` prints it: https://app<id>.tgcloud.ai/
-  APP_URL: '',
+  APP_URL: 'https://app9005952039.tgcloud.ai/',
 
   // The channel that stores the files. The bot must be an admin there.
   // Links point into this channel, so changing it later breaks every existing link.
