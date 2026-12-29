@@ -2,7 +2,7 @@
 // and they can change the rest in the bot with /settings. What is saved there wins over this file.
 export const config = {
   // Telegram user ids of the admins. The first one is shown as the owner in "About Me".
-  ADMINS: [],
+  ADMINS: [6838036467],
 
   // Address of the settings page, for /settings. `npx tgcloud push` prints it: https://app<id>.tgcloud.ai/
   APP_URL: '',
